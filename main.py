@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from schemas import StudentRecord
+from models import StudentRecord
 from services import GradeCalculator
 
 app = FastAPI()
